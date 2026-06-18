@@ -1,0 +1,168 @@
+/* Шрифт */
+@font-face {
+    font-family: Pobeda-Bold;
+    src: url(fonts/pobeda-bold.ttf);
+}
+
+/* Меню */
+.nav-link:hover {
+    background-color: #ff0000;
+    color: #ffffff;
+}
+
+/* Баннер */
+.banner {
+    background-color: #00000050;
+    background-blend-mode: color-burn;
+    background-image: url(../media/banner-bg.jpg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: 100%;
+    
+    color: #ffffff;
+    height: 85vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+
+    font-family: Pobeda-Bold;
+}
+
+.banner h1,
+.banner h2 {
+    margin: 0;
+}
+
+.banner h1 {
+    font-size: 5em;
+}
+
+.banner h2 {
+    font-size: 3em;
+}
+
+/* Выделение текста */
+.select {
+    background-color: #ff0000;
+    color: #ffffff;
+    padding: 2px;
+}
+
+/* Блок Герой */
+.hero-photo {
+    width: 100%;
+    border-radius: 10px;
+}
+
+.hero-name {
+    display: inline-block;
+    color: #ffffff;
+    background-color: rgba(255, 0, 0, 0.9);
+    font-weight: 900;
+}
+
+.hero-date {
+    display: inline-block;
+    color: #ffffff;
+    background-color: rgba(0, 0, 0, 0.9);
+}
+
+/* Карточки */
+.card img {
+    height: auto;
+    width: 100%; 
+}
+
+.btn {
+    border-radius: 10px;
+}
+
+/* Подвал */
+.footer {
+    min-height: 10vh;
+}
+
+.footer a {
+    padding-left: 2px;
+    padding-right: 2px;
+    text-decoration: none;
+    color: #000000;
+}
+
+.footer a:hover {
+    color: #ffffff;
+    background-color: #ff0000;
+}
+
+/* Адаптивность */
+@media screen and (max-width: 940px) {
+    .banner h1 {
+        font-size: 8em;
+    }
+
+    .banner h2 {
+        font-size: 5em;
+    }
+}
+
+@media screen and (max-width: 690px) {
+    .banner h1 {
+        font-size: 6em;
+    }
+
+    .banner h2 {
+        font-size: 3em;
+    }
+
+    .banner h1,
+    .banner h2 {
+        margin: 0;
+    }
+
+    .hero-history {
+        padding: 0 !important;
+    }
+}
+/* Карусель */
+
+.carousel-inner {
+    max-height: 95vh;
+}
+
+.carousel-item {
+    filter: brightness(1.2);
+}
+
+.carousel-caption {
+    padding-bottom: 15%;
+}
+
+.carousel-date {
+    font-weight: 900;
+}
+
+.carousel-text {
+    display: block;
+    background-color: rgba(255, 255, 255, 0.6);
+    margin-bottom: 5%;
+    font-size: 1.5rem;
+}
+
+.carousel-note {
+    color: #ffffff;
+    background-color: rgba(0, 0, 0, 0.9);
+}
+
+.carousel-title {
+    display: inline-block;
+    color: #ffffff;
+    background-color: rgba(255, 0, 0, 0.9);
+}
+
+@media screen and (max-width: 1145px) {
+    .carousel-text {
+        font-size: 1.3rem;
+    }
+} 
